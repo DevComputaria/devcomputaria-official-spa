@@ -14,12 +14,17 @@ view =
             ]
         , p [ class "font-mono text-zinc-500 text-xs tracking-[0.5em] uppercase mb-12" ]
             [ text "Extreme Go Horse & Legacy Systems" ]
-        , div [ class "flex gap-4" ]
+        , div [ class "flex flex-wrap gap-4 justify-center" ]
             [ a
                 [ href "#articles"
                 , class "px-8 py-3 bg-white text-black font-bold font-mono text-[10px] uppercase hover:invert transition"
                 ]
                 [ text "Manifesto & Artigos" ]
+            , a
+                [ href "#projects"
+                , class "px-8 py-3 border border-white font-bold font-mono text-[10px] uppercase hover:bg-white hover:text-black transition"
+                ]
+                [ text "Projetos" ]
             , a
                 [ href "#videos"
                 , class "px-8 py-3 border border-white font-bold font-mono text-[10px] uppercase hover:bg-white hover:text-black transition"

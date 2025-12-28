@@ -10,6 +10,7 @@ import Ports
 import Sections.Articles as Articles
 import Sections.Footer as Footer
 import Sections.Hero as Hero
+import Sections.Projects as Projects
 import Sections.Videos as Videos
 
 
@@ -61,10 +62,10 @@ view model =
     div
         [ on "mousemove" mouseDecoder
         ]
-        [ canvas [ id "starfield" ] []
-        , Nav.view
+        [ Nav.view
         , Hero.view
         , Articles.view
+        , Projects.view
         , Videos.view
         , Footer.view
         ]
