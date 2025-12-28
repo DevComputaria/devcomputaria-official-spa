@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevComputaria | Official SPA</title>
+    <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+
+<body>
+    <div id="app"></div>
+    <script type="module">
+        import { Elm } from './src/Main.elm'
+        import { initStars } from './assets/js/stars.js'
+
+        const app = Elm.Main.init({
+            node: document.getElementById('app')
+        })
+
+        // Initialize starfield with Elm app
+        initStars(app)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+# DevComputaria SPA
+
+node_modules/
+elm-stuff/
+dist/
+.DS_Store
+*.log
+
+# Copilot instructions (private AI guidelines)
+.github/copilot-instructions.md
